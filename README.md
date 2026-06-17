@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎮 EgoCS-400K: Multi-Grained Ego-Centric Counter-Strike Dataset
+# 🎮 EgoCS-400K: An Egocentric Gameplay Dataset for World Models
 
 **A large-scale ego-centric CS dataset with synchronized video, replay telemetry, action chains, segments, and captions.**
 

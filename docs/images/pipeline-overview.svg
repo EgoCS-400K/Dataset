@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+  <title id="title">CS2 annotation pipeline overview</title>
+  <desc id="desc">CS2 demo and player video are converted into structured actions, protected chains, temporal segments, viewer assets, and optional captions.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#172033"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7dd3fc"/>
+    </marker>
+    <style>
+      .title { fill: #f8fafc; font: 700 28px system-ui, sans-serif; }
+      .subtitle { fill: #94a3b8; font: 15px system-ui, sans-serif; }
+      .box { fill: #1e293b; stroke: #475569; stroke-width: 2; rx: 14; }
+      .box-accent { fill: #263348; stroke: #38bdf8; stroke-width: 2; rx: 14; }
+      .label { fill: #f1f5f9; font: 700 17px system-ui, sans-serif; text-anchor: middle; }
+      .detail { fill: #a8b5c7; font: 13px system-ui, sans-serif; text-anchor: middle; }
+      .line { fill: none; stroke: #7dd3fc; stroke-width: 3; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1200" height="480" rx="24" fill="url(#bg)"/>
+  <text x="54" y="58" class="title">From CS2 gameplay to model-ready annotations</text>
+  <text x="54" y="86" class="subtitle">Synchronized demo telemetry and player POV video remain aligned through every processing stage.</text>
+
+  <rect x="55" y="140" width="180" height="92" class="box"/>
+  <text x="145" y="177" class="label">CS2 Demo</text>
+  <text x="145" y="202" class="detail">ticks, events, state</text>
+
+  <rect x="55" y="280" width="180" height="92" class="box"/>
+  <text x="145" y="317" class="label">Player POV</text>
+  <text x="145" y="342" class="detail">original MP4 video</text>
+
+  <path d="M235 186 H315" class="line"/>
+  <path d="M235 326 H275 Q295 326 295 306 V238 Q295 218 315 218" class="line"/>
+
+  <rect x="315" y="158" width="190" height="120" class="box-accent"/>
+  <text x="410" y="198" class="label">Parse and Align</text>
+  <text x="410" y="225" class="detail">per-tick player states</text>
+  <text x="410" y="248" class="detail">atomic action spans</text>
+
+  <path d="M505 218 H580" class="line"/>
+
+  <rect x="580" y="158" width="190" height="120" class="box"/>
+  <text x="675" y="198" class="label">Action Timeline</text>
+  <text x="675" y="225" class="detail">normalized actions</text>
+  <text x="675" y="248" class="detail">protected chains</text>
+
+  <path d="M770 218 H845" class="line"/>
+
+  <rect x="845" y="158" width="190" height="120" class="box-accent"/>
+  <text x="940" y="198" class="label">DP Segmentation</text>
+  <text x="940" y="225" class="detail">action-aware boundaries</text>
+  <text x="940" y="248" class="detail">frame-accurate clips</text>
+
+  <path d="M940 278 V326 H855 V344" class="line"/>
+  <path d="M940 278 V326 H1065 V344" class="line"/>
+
+  <rect x="745" y="344" width="220" height="82" class="box"/>
+  <text x="855" y="378" class="label">Interactive Viewer</text>
+  <text x="855" y="402" class="detail">inspect, play, resegment</text>
+
+  <rect x="985" y="344" width="160" height="82" class="box"/>
+  <text x="1065" y="378" class="label">VLM Captions</text>
+  <text x="1065" y="402" class="detail">optional enrichment</text>
+</svg>
+

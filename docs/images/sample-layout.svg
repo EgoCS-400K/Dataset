@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">Player-round sample contents</title>
+  <desc id="desc">Each sample contains videos, parsed tick data, annotations, and optional captions.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" x2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+    <style>
+      .heading { fill: #f8fafc; font: 700 27px system-ui, sans-serif; }
+      .sub { fill: #a5b4fc; font: 15px system-ui, sans-serif; }
+      .card { fill: #172033; stroke: #52627a; stroke-width: 2; rx: 14; }
+      .card-title { fill: #e0f2fe; font: 700 18px system-ui, sans-serif; }
+      .item { fill: #cbd5e1; font: 14px ui-monospace, SFMono-Regular, Consolas, monospace; }
+      .tag { fill: #38bdf8; font: 700 12px system-ui, sans-serif; }
+    </style>
+  </defs>
+  <rect width="1200" height="430" rx="24" fill="url(#bg2)"/>
+  <text x="52" y="56" class="heading">One sample = one player POV round</text>
+  <text x="52" y="84" class="sub">A stable directory joins media, telemetry, actions, segments, and captions by sample ID.</text>
+
+  <rect x="52" y="125" width="250" height="240" class="card"/>
+  <text x="78" y="161" class="card-title">Videos</text>
+  <text x="78" y="193" class="item">original.mp4</text>
+  <text x="78" y="221" class="item">overlay.mp4</text>
+  <text x="78" y="260" class="tag">VISUAL STREAM</text>
+  <text x="78" y="292" class="item">POV appearance</text>
+  <text x="78" y="320" class="item">camera motion</text>
+
+  <rect x="332" y="125" width="250" height="240" class="card"/>
+  <text x="358" y="161" class="card-title">Parsed Telemetry</text>
+  <text x="358" y="193" class="item">actions.csv</text>
+  <text x="358" y="221" class="item">action_segments.csv</text>
+  <text x="358" y="249" class="item">summary.json</text>
+  <text x="358" y="288" class="tag">STRUCTURED TRUTH</text>
+  <text x="358" y="320" class="item">ticks, state, events</text>
+
+  <rect x="612" y="125" width="250" height="240" class="card"/>
+  <text x="638" y="161" class="card-title">Annotations</text>
+  <text x="638" y="193" class="item">action_timeline.json</text>
+  <text x="638" y="221" class="item">segments.base_dp_v1.json</text>
+  <text x="638" y="260" class="tag">TEMPORAL LABELS</text>
+  <text x="638" y="292" class="item">action IDs</text>
+  <text x="638" y="320" class="item">frame boundaries</text>
+
+  <rect x="892" y="125" width="256" height="240" class="card"/>
+  <text x="918" y="161" class="card-title">Optional Captions</text>
+  <text x="918" y="193" class="item">captions/*.jsonl</text>
+  <text x="918" y="232" class="tag">LANGUAGE LAYER</text>
+  <text x="918" y="264" class="item">visible motion</text>
+  <text x="918" y="292" class="item">temporal ordering</text>
+  <text x="918" y="320" class="item">uncertainty notes</text>
+</svg>
+
